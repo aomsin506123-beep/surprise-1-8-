@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Happy 1 Year 8 Months ❤️</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 80px 20px;
+}
+
+h1 {
+  font-size: 3em;
+  animation: fadeIn 2s ease-in-out;
+}
+
+p {
+  font-size: 1.3em;
+  max-width: 600px;
+  margin: auto;
+  animation: fadeIn 3s ease-in-out;
+}
+
+button {
+  margin-top: 40px;
+  padding: 15px 30px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff6f91;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.hidden {
+  display: none;
+}
+
+.heart {
+  font-size: 4em;
+  cursor: pointer;
+  animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+  <h1>Happy 1 Year 8 Months 💕</h1>
+  <p>
+    ถึงเราจะอยู่ต่างจังหวัด  
+    แต่ความคิดถึงไม่เคยมีระยะทาง  
+    ขอบคุณที่ยังจับมือกันแน่นขนาดนี้
+  </p>
+
+  <button onclick="showSurprise()">กดเพื่อดูเซอร์ไพรส์ 🎁</button>
+
+  <div id="surprise" class="hidden">
+    <p style="margin-top:40px;">
+      ไม่รู้อนาคตจะไกลแค่ไหน  
+      แต่รู้แค่ว่า…  
+      ยังอยากมีเธออยู่ในทุกวัน
+    </p>
+
+    <div class="heart" onclick="secret()">❤️</div>
+  </div>
+</div>
+
+<script>
+function showSurprise() {
+  document.getElementById("surprise").classList.remove("hidden");
+}
+
+function secret() {
+  alert("มีแค่เธอคนเดียวที่เราอยากเซอร์ไพรส์แบบนี้ 😊");
+}
+</script>
+</body>
+</html>
